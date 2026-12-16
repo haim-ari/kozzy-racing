@@ -46,7 +46,7 @@
   }
  },
  "weather": {
-  "tempC": 23,
+  "tempC": 22.7,
   "condition": "rain",
   "windKmh": 20,
   "rainMm": 10.8

@@ -54,7 +54,7 @@
   }
  },
  "weather": {
-  "tempC": 29.3,
+  "tempC": 29,
   "condition": "cloudy",
   "windKmh": 23,
   "rainMm": 0
